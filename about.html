@@ -2,96 +2,65 @@
 <html lang="en">
 
 <head>
-    <script source="https://code.jquery.com/jquery-3.7.1.min.js"></script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Moira Hill</title>
     <link rel="stylesheet" href="styles.css">
-    <link rel="shortcut icon" type="image/png" href="logo.ico">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
-        href="https://fonts.googleapis.com/css2?family=DotGothic16&family=IBM+Plex+Sans:ital,wght@0,100..700;1,100..700&family=VT323&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Geist:ital,wght@0,100..900;1,100..900&family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&display=swap"
         rel="stylesheet">
-    <title>Moira Hill Design</title>
 </head>
-<style>
-
-</style>
 
 <body>
-    <nav id="top">
-        <a href="index.html"><img src="logo.png" class="logo"></a>
-        <ul class="nav-menu">
-            <li class="nav-item">
-                <a href="index.html" class="active nav-link">Works</a>
-            </li>
-            <li class="nav-item">
-                <a href="categories.html" class="nav-link">Categories</a>
-            </li>
-            <li class="nav-item">
-                <a href="about.html" class="nav-link">About</a>
-            </li>
-        </ul>
-        <div class="hamburger">
-            <span class="bar"></span>
-            <span class="bar"></span>
-            <span class="bar"></span>
+    
+    <div class="header">
+        <nav class="nav">
+            <a href="index.html" class="name">
+                <h2 class="titles">Moira Hill <span class="titles">| About</span></h2>
+            </a>
+            <h3>Design | Web Development </h3>
+            <span class="close" onclick="openNavbar()">&#9776;</span>
+            <div id="navbar" class="overlay">
+                <a href="javascript:void(0);" onclick="closeNavbar()" class="closer">&#9932;</a>
+                <div class="overlay-content">
+                    <a href="index.html">Work</a>
+                    <a href="about.html">About</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+            </div>
+        </nav>
+        <div class="desktopNav">
+            <a href="index.html">Work</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
         </div>
-    </nav>
-    <div class="sidebar">
-
     </div>
-    <div class="abouttab">
-        <div class="aboutimg">
-            <img class="aboutimg" src="cat_glasses.jpg">
-        </div>
-        <div class="abouttext">
-            <p>I am a senior at Kutztown University of Pennsylvania, and I will be graduating in
-                December 2026 with a BFA in Communication Design. I have a concentration in interactive
-                design, specifically web development. I have a lot of experience with freelance web design for
-                blogs, portfolios, and more. My extensive background of site development has honed my skills
-                in many coding languages, including HTML/CSS, JavaScript, and Python. My skills cover both
-                frontend and backend development, allowing me to create unique, responsive, and memorable
-                websites for a number of different purposes.
-                <br>
-                I find something deeply compelling about the intersection of code and human
-                experience, and that fascination has been a driving force in my work. My code has been
-                featured in Kutztown University’s Creative Code exhibition, where students used p5js to code an
-                interactive gallery piece. Having my work displayed was a meaningful milestone, but what
-                stayed with me was watching guests engage with something I had built. That feeling is what
-                pushes me to keep experimenting and asking how technology can help us.
-            </p>
-            <div class="aboutlinks">
-                <a href="https://github.com/mhilldesign" target="_blank">
-                    <div class="github"></div>
-                </a>
-                <a href="https://www.linkedin.com/in/moira-hill-363b66286/" target="_blank">
-                    <div class="linkedin"></div>
-                </a>
-                <a href="https://www.behance.net/moirahill2#" target="_blank">
-                    <div class="behance"></div>
-                </a>
-                <a href="mhill_resume.pdf" download="mhill_resume.pdf">
-                    <button class="resumeButton">My Resume</button>
-                </a>
+    <hr>
+    <div class="desktopAbout">
+        <img src="images/headshot_placeholder.jpg" class="headshot">
+        <div class="about">
+            <p class="aboutText">I am a senior at Kutztown University of Pennsylvania, and I will be graduating in December 2026 with a
+                BFA in Communication Design. I have a concentration in interactive design, specifically web development.
+                I have a lot of experience with freelance web design for blogs, portfolios, and more. My extensive
+                background of site development has honed my skills in many coding languages, including HTML/CSS,
+                JavaScript, and Python. My skills cover both frontend and backend development, allowing me to create
+                responsive and memorable websites for many different purposes.</p>
+            <div class="socials">
+                <a href="images/moira_hill_resume_2026.pdf" target="_blank"><button class="button">Resume</button></a>
+                <a href="https://github.com/mhilldesign" target="_blank"><button class="button">Github</button></a>
+                <a href="https://linkedin.com" target="_blank"><button class="button">LinkedIn</button></a>
             </div>
         </div>
-
     </div>
-    <script>
-        const hamburger = document.querySelector(".hamburger")
-        const nav_menu = document.querySelector(".nav-menu")
 
-        hamburger.addEventListener("click", () => {
-            hamburger.classList.toggle("active");
-            nav_menu.classList.toggle("active");
-        })
 
-        document.querySelectorAll(".nav-link").forEach(n => n.addEventListener("click", () => {
-            hamburger.classList.remove("active");
-            nav_menu.classList.remove("active");
-        }))
-    </script>
+
+    <footer class="aboutFooter">
+        <h3>Moira Hill | 2026</h3>
+    </footer>
 </body>
+<script src="scripts.js"></script>
 
 </html>

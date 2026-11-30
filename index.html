@@ -2,166 +2,62 @@
 <html lang="en">
 
 <head>
-    <script source="https://code.jquery.com/jquery-3.7.1.min.js"></script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Moira Hill</title>
     <link rel="stylesheet" href="styles.css">
-    <link rel="shortcut icon" type="image/png" href="logo.ico">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
-        href="https://fonts.googleapis.com/css2?family=DotGothic16&family=IBM+Plex+Sans:ital,wght@0,100..700;1,100..700&family=VT323&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Geist:ital,wght@0,100..900;1,100..900&family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&display=swap"
         rel="stylesheet">
-    <title>Moira Hill Design</title>
 </head>
-<style>
-
-</style>
 
 <body>
-    <nav id="top">
-        <a href="index.html"><img src="logo.png" class="logo"></a>
-        <ul class="nav-menu">
-            <li class="nav-item">
-                <a href="index.html" class="active nav-link">Works</a>
-            </li>
-            <li class="nav-item">
-                <a href="categories.html" class="nav-link">Categories</a>
-            </li>
-            <li class="nav-item">
-                <a href="about.html" class="nav-link">About</a>
-            </li>
-        </ul>
-        <div class="hamburger">
-            <span class="bar"></span>
-            <span class="bar"></span>
-            <span class="bar"></span>
-        </div>
-    </nav>
-    </div>
-
-    <div class="menu-bg" id="menu-bg"></div>
-    </nav>
-    <div class="sidebar">
-
-    </div>
-    <div class="gallery">
-        <div class="row">
-            <div class="column">
-                <div class="container">
-                    <img src="portfolio-patterns-01.png">
-                    <a href="fish.html" class="overlay">
-                        <div class="textbox">
-                            <h1 class="text">Fish Game</h1>
-                            <p class="textsmall">A small interactive experience to experiment using p5js.</p>
-                        </div>
-                    </a>
-                </div>
-                <div class="container">
-                    <img src="portfolio-patterns-04.png">
-                    <a href="magazine.html" class="overlay">
-                        <div class="textbox">
-                            <h1 class="text">Techstyles</h1>
-                            <p class="textsmall">A fashion magazine that shows off the more technical and conceptual
-                                side of clothing design.</p>
-                        </div>
-                    </a>
-                </div>
-                <div class="container">
-                    <img src="portfolio-patterns-07.png">
-                    <a href="wordpress.html" class="overlay">
-                        <div class="textbox">
-                            <h1 class="text">Enigmatic Elixirs</h1>
-                            <p class="textsmall">This WordPress-hosted web shop carries scents for the strange and
-                                mysterious.</p>
-                        </div>
-                    </a>
+    
+    <div class="header">
+        <nav class="nav">
+            <a href="index.html" class="name">
+                <h1>Moira Hill</h1>
+            </a>
+            <h3>Design | Web Development </h3>
+            <span class="open" onclick="openNavbar()">&#9776;</span>
+            <div id="navbar" class="overlay">
+                <a href="javascript:void(0);" onclick="closeNavbar()" class="closer">&#9932;</a>
+                <div class="overlay-content">
+                    <a href="index.html">Work</a>
+                    <a href="about.html">About</a>
+                    <a href="contact.html">Contact</a>
                 </div>
             </div>
-            <div class="column">
-                <div class="container">
-                    <img src="portfolio-patterns-02.png">
-                    <a href="green.html" class="overlay">
-                        <div class="textbox">
-                            <h1 class="text">The Greenhouse Bakery</h1>
-                            <p class="textsmall">This bakery aims to change cannabis branding with a personality that
-                                dials down the noise...</p>
-                        </div>
-                    </a>
-                </div>
-                <div class="container">
-                    <img src="portfolio-patterns-05.png">
-                    <a href="comic.html" class="overlay">
-                        <div class="textbox">
-                            <h1 class="text">Constructing Community</h1>
-                            <p class="textsmall">When New York's low-income housing becomes dangerous for its
-                                inhabitants, one woman decides to...</p>
-                        </div>
-                    </a>
-                </div>
-                <div class="container">
-                    <img src="portfolio-patterns-08.png">
-                    <a href="letterhead.html" class="overlay">
-                        <div class="textbox">
-                            <h1 class="text">Toxic Tavern</h1>
-                            <p class="textsmall">Here's your chance to bite back at the most venomous creatures the
-                                animal kingdom has to offer.</p>
-                        </div>
-                    </a>
-                </div>
-            </div>
-            <div class="column">
-                <div class="container">
-                    <img src="artisan_archive_box.png">
-                    <a href="artisan.html" class="overlay">
-                        <div class="textbox">
-                            <h1 class="text">Artisan's Archive</h1>
-                            <p class="textsmall">A site & app combo that breathes new life into nearly extinct crafts.</p>
-                        </div>
-                    </a>
-                </div>
-                <div class="container">
-                    <img src="portfolio-patterns-03.png">
-                    <a href="album.html" class="overlay">
-                        <div class="textbox">
-                            <h1 class="text">Motherboard</h1>
-                            <p class="textsmall">An expressive compilation album that doubles as love letter to female
-                                electronic musicians.</p>
-                        </div>
-                    </a>
-                </div>
-                <div class="container">
-                    <img src="portfolio-patterns-06.png">
-                    <a href="app.html" class="overlay">
-                        <div class="textbox">
-                            <h1 class="text">Inktank</h1>
-                            <p class="textsmall">Write a collaborative story with friends, anywhere, anytime.</p>
-                        </div>
-                    </a>
-                </div>
-            </div>
+        </nav>
+        <div class="desktopNav">
+            <a href="index.html">Work</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
         </div>
     </div>
+    <hr>
+    <div class="heroes">
+        <a href="ram.html"><img src="images/ram-hero.png" class="hero"></a>
+        <a href="fish.html"><img src="images/fish-hero.png" class="hero"></a>
+        <a href="metro.html"><img src="images/metro-hero.png" class="hero"></a>
+        <a href="stray.html"><img src="images/stray-hero.png" class="hero"></a>
+        <a href="artisan.html"><img src="images/artisan-hero.png" class="hero"></a>
+    </div>
+
+
+
+     <a href="#top" class="btt">Back to Top</a>
     <footer>
-        <a href="https://mhill.design/index.html#top">
-            <p class="btt">Back to Top</p>
-        </a>
-        <p class="credits">Moira Hill | 2026</p>
+        <div class="leftinfo">
+        <h3>Moira Hill | 2026</h3>
+        <h4>mojahiwork@gmail.com</h4>
+        <h4>mhill.design</h4>
+        </div>
+        </div>
     </footer>
-    <script>
-        const hamburger = document.querySelector(".hamburger")
-        const nav_menu = document.querySelector(".nav-menu")
-
-        hamburger.addEventListener("click", () => {
-            hamburger.classList.toggle("active");
-            nav_menu.classList.toggle("active");
-        })
-
-        document.querySelectorAll(".nav-link").forEach(n => n.addEventListener("click", () => {
-            hamburger.classList.remove("active");
-            nav_menu.classList.remove("active");
-        }))
-    </script>
 </body>
+<script src="scripts.js"></script>
 
 </html>
